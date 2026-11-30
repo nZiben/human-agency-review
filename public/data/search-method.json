@@ -1,6 +1,44 @@
 {
-  "checked_at": "2026-11-16",
+  "checked_at": "2026-11-30",
   "method": "Retained initial bounded corpus plus incremental, paginated arXiv submission/update discovery with a seven-day overlap. Explicit title/abstract filters; metadata-only candidates. No automatic scientific synthesis or review changes.",
-  "plan_sha256": "97b575903f8069550ba0542f8ba1d30a6d89c44a5d47c10226e9dce467b332d2",
-  "searches": []
+  "plan_sha256": "c7e67d22df462275aa1605f5585a523fb45e5b2b4f620f5849fb7944405ad6d8",
+  "searches": [
+    {
+      "topic": "human-agency",
+      "strategy": "recent",
+      "label": "Incremental submittedDate",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202611302359%5D+AND+submittedDate%3A%5B202611090000+TO+202611302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "returned": 6,
+      "eligible_returned": 6,
+      "total_matches": 6,
+      "truncated": false,
+      "scope_excluded": 0,
+      "scope_excluded_ids": [],
+      "response_sha256": "e37c7fe962039ea853908e3a8f950bbe6515b248ba066119fde456779561497c",
+      "incremental": true,
+      "complete": true,
+      "window_start": "2026-11-09",
+      "page": 0
+    },
+    {
+      "topic": "human-agency",
+      "strategy": "recent",
+      "label": "Incremental lastUpdatedDate",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202611302359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
+      "returned": 100,
+      "eligible_returned": 13,
+      "total_matches": 477,
+      "truncated": false,
+      "scope_excluded": 2,
+      "scope_excluded_ids": [
+        "2608.25091v2",
+        "2608.30429v2"
+      ],
+      "response_sha256": "35d4a433806f85d0715a9427865f5d80aedc75e52da03f16d4c2078ffb59a9dc",
+      "incremental": true,
+      "complete": true,
+      "window_start": "2026-11-09",
+      "page": 0
+    }
+  ]
 }

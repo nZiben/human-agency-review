@@ -120,7 +120,8 @@
       "checked_at": "2026-11-22",
       "read_sections": "§4–7: новая async-библиотека, 52 участника основного исследования; качественный разбор 51 доступной записи экрана.",
       "decision": "core",
-      "reason": "Источник опубликованного обзора."
+      "reason": "Источник опубликованного обзора.",
+      "available_arxiv_id": "2601.20245v3"
     },
     {
       "id": "arxiv-2512-12413",
@@ -1950,6 +1951,338 @@
       "read_sections": "Выбранные фрагменты методов, результатов/обсуждения и ограничений; не полный разбор всех страниц: S3 3. Methods; S4 4. Results; S5.SS1 5. Discussion / 5.1. Limitations",
       "decision": "core",
       "reason": "Источник опубликованного обзора."
+    },
+    {
+      "id": "arxiv-2611-33471",
+      "title": "Designing an Integrated Learning Ecosystem for Introductory Python Programming: Scaffolded Problem Solving, Tablet-Inspired Navigation, and AI-Enhanced Instruction",
+      "authors": [
+        "Xinxing Wu",
+        "Johnathan Rogers"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.33471v1",
+      "url": "https://arxiv.org/abs/2611.33471v1",
+      "published_at": "2026-11-24",
+      "updated_at": "2026-11-24",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-27011",
+      "title": "FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models",
+      "authors": [
+        "Shuai Peng",
+        "Yongkai Liao",
+        "Yuxin Cheng",
+        "Haoyuan Wang",
+        "Jian Huang"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.27011v1",
+      "url": "https://arxiv.org/abs/2611.27011v1",
+      "published_at": "2026-11-20",
+      "updated_at": "2026-11-20",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-25734",
+      "title": "From Reliance to Overreliance: Taxonomizing and Detecting Relational Risks in AI Companionship",
+      "authors": [
+        "Viet Cuong Nguyen",
+        "Fiona Li",
+        "Chang Wan",
+        "Sheyril Agarwal",
+        "Nhi Nguyen",
+        "Angel Hsing-Chi Hwang",
+        "Munmun De Choudhury"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.25734v1",
+      "url": "https://arxiv.org/abs/2611.25734v1",
+      "published_at": "2026-11-19",
+      "updated_at": "2026-11-19",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-23058",
+      "title": "WIP: Exploring Student-Created AI Agents and Instructional Videos to Foster Engagement in Computing Education",
+      "authors": [
+        "Lucas G. Zangari",
+        "Olufisayo Omojokun",
+        "Pedro Guillermo Feijóo-García"
+      ],
+      "year": 2026,
+      "doi": "10.1109/FIE63693.2025.11328665",
+      "arxiv_id": "2611.23058v1",
+      "url": "https://arxiv.org/abs/2611.23058v1",
+      "published_at": "2026-11-17",
+      "updated_at": "2026-11-17",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-14664",
+      "title": "Outcome Over Learning? Evidence from Student Use of AI Code Assistants for Unit Test Writing",
+      "authors": [
+        "Daniel Hinbest",
+        "Jeremy S. Bradbury",
+        "Michael A. Miljanovic"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.14664v1",
+      "url": "https://arxiv.org/abs/2611.14664v1",
+      "published_at": "2026-11-10",
+      "updated_at": "2026-11-10",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2611-02016",
+      "title": "Improving Entrepreneurial Skills by Practicing with AI",
+      "authors": [
+        "Amir Globerson",
+        "Anisha Choudhury",
+        "Anna Iurchenko",
+        "Ashley Hemmy",
+        "Avinatan Hassidim",
+        "Cathy Cheung",
+        "Christine Ryan",
+        "Darlene Lacey",
+        "Elizabeth Kim",
+        "Femi Olanubi",
+        "Gabby Espinosa",
+        "Gaby Andrews",
+        "Gal Elidan",
+        "Hannah Lieber",
+        "Hairong Mu",
+        "Jason Delgatto",
+        "J. D. LaRock",
+        "Jeannine Schloss",
+        "Katherine Chou",
+        "Nir Kerem",
+        "Niv Efron",
+        "Rajvi Kapadia",
+        "Rena Levitt",
+        "Rotem Yulzary",
+        "Shashank Agarwal",
+        "Tracey Lee-Joe",
+        "Victor Martinez",
+        "Yael Haramaty",
+        "Yishay Mor",
+        "Yossi Matias"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2611.02016v2",
+      "url": "https://arxiv.org/abs/2611.02016v2",
+      "published_at": "2026-11-01",
+      "updated_at": "2026-11-23",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2607-29519",
+      "title": "A Grey Literature Review of Graduate Students' Research Practices and Skills in the LLM Era",
+      "authors": [
+        "Enne Rebeca Silva de Freitas",
+        "Gustavo Pinto",
+        "Danilo Monteiro"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2607.29519v2",
+      "url": "https://arxiv.org/abs/2607.29519v2",
+      "published_at": "2026-07-31",
+      "updated_at": "2026-11-17",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2607-24558",
+      "title": "Proceedings of The First Reflection in Creative Experience (RiCE) Workshop",
+      "authors": [
+        "Corey Ford",
+        "Olga Sutskova",
+        "Samuel Rhys Cox",
+        "Sarah Sterman",
+        "Max Kreminski",
+        "Rosa Van Koningsbruggen",
+        "Anqi Wang",
+        "Ege Otenen",
+        "Karly Ross",
+        "Giulia Di Fede",
+        "Yinmiao Li",
+        "Salvatore Andolina",
+        "Marit Bentvelzen",
+        "Pan Hui",
+        "Nick Bryan-Kinns"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2607.24558v2",
+      "url": "https://arxiv.org/abs/2607.24558v2",
+      "published_at": "2026-07-27",
+      "updated_at": "2026-11-13",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2606-06253",
+      "title": "When the Scaffold Stays On: AI, Practice Style, and Screening in Elite Skill Formation",
+      "authors": [
+        "Song Yao"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2606.06253v5",
+      "url": "https://arxiv.org/abs/2606.06253v5",
+      "published_at": "2026-06-04",
+      "updated_at": "2026-11-20",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2510-12915",
+      "title": "Toward LLM-Supported Automated Assessment of Critical Thinking Subskills",
+      "authors": [
+        "Marisa C. Peczuh",
+        "Nischal Ashok Kumar",
+        "Ryan Baker",
+        "Blair Lehman",
+        "Danielle Eisenberg",
+        "Caitlin Mills",
+        "Payu Wittawatolarn",
+        "Kushaan Naskar",
+        "Keerthi Chebrolu",
+        "Sudhip Nashi",
+        "Cadence Young",
+        "Brayden Liu",
+        "Sherry Lachman",
+        "Andrew Lan"
+      ],
+      "year": 2025,
+      "doi": "",
+      "arxiv_id": "2510.12915v3",
+      "url": "https://arxiv.org/abs/2510.12915v3",
+      "published_at": "2025-10-14",
+      "updated_at": "2026-11-16",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2510-11954",
+      "title": "VizCopilot: Fostering Appropriate Reliance on Enterprise Chatbots with Context Visualization",
+      "authors": [
+        "Sam Yu-Te Lee",
+        "Jingya Chen",
+        "Albert Calzaretto",
+        "Richard Lee",
+        "Samir Passi",
+        "Alice Ferng",
+        "Mihaela Vorvoreanu"
+      ],
+      "year": 2025,
+      "doi": "",
+      "arxiv_id": "2510.11954v3",
+      "url": "https://arxiv.org/abs/2510.11954v3",
+      "published_at": "2025-10-13",
+      "updated_at": "2026-11-12",
+      "checked_at": "2026-11-30",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
     }
   ],
   "versions": [

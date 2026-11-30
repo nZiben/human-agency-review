@@ -1,26 +1,455 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-16",
-  "through": "2026-11-16",
+  "checked_at": "2026-11-30",
+  "through": "2026-11-30",
   "method": "Retained initial bounded corpus plus incremental, paginated arXiv submission/update discovery with a seven-day overlap. Explicit title/abstract filters; metadata-only candidates. No automatic scientific synthesis or review changes.",
   "topics": {
-    "human-agency": []
+    "human-agency": [
+      {
+        "title": "Designing an Integrated Learning Ecosystem for Introductory Python Programming: Scaffolded Problem Solving, Tablet-Inspired Navigation, and AI-Enhanced Instruction",
+        "authors": [
+          "Xinxing Wu",
+          "Johnathan Rogers"
+        ],
+        "year": 2026,
+        "arxiv_id": "2611.33471v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2611.33471v1",
+        "id": "arxiv-2611-33471",
+        "published_at": "2026-11-24",
+        "updated_at": "2026-11-24",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models",
+        "authors": [
+          "Shuai Peng",
+          "Yongkai Liao",
+          "Yuxin Cheng",
+          "Haoyuan Wang",
+          "Jian Huang"
+        ],
+        "year": 2026,
+        "arxiv_id": "2611.27011v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2611.27011v1",
+        "id": "arxiv-2611-27011",
+        "published_at": "2026-11-20",
+        "updated_at": "2026-11-20",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "From Reliance to Overreliance: Taxonomizing and Detecting Relational Risks in AI Companionship",
+        "authors": [
+          "Viet Cuong Nguyen",
+          "Fiona Li",
+          "Chang Wan",
+          "Sheyril Agarwal",
+          "Nhi Nguyen",
+          "Angel Hsing-Chi Hwang",
+          "Munmun De Choudhury"
+        ],
+        "year": 2026,
+        "arxiv_id": "2611.25734v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2611.25734v1",
+        "id": "arxiv-2611-25734",
+        "published_at": "2026-11-19",
+        "updated_at": "2026-11-19",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "WIP: Exploring Student-Created AI Agents and Instructional Videos to Foster Engagement in Computing Education",
+        "authors": [
+          "Lucas G. Zangari",
+          "Olufisayo Omojokun",
+          "Pedro Guillermo Feijóo-García"
+        ],
+        "year": 2026,
+        "arxiv_id": "2611.23058v1",
+        "doi": "10.1109/FIE63693.2025.11328665",
+        "url": "https://arxiv.org/abs/2611.23058v1",
+        "id": "arxiv-2611-23058",
+        "published_at": "2026-11-17",
+        "updated_at": "2026-11-17",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "Do People Trust AI Assistants Even When They Are Consistently Wrong?",
+        "authors": [
+          "Cameron R. Jones",
+          "Julia Wong",
+          "Aaron S. Cohen",
+          "James Woolley",
+          "Benjamin K. Bergen"
+        ],
+        "year": 2026,
+        "arxiv_id": "2611.14833v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2611.14833v1",
+        "id": "arxiv-2611-14833",
+        "published_at": "2026-11-10",
+        "updated_at": "2026-11-10",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "Outcome Over Learning? Evidence from Student Use of AI Code Assistants for Unit Test Writing",
+        "authors": [
+          "Daniel Hinbest",
+          "Jeremy S. Bradbury",
+          "Michael A. Miljanovic"
+        ],
+        "year": 2026,
+        "arxiv_id": "2611.14664v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2611.14664v1",
+        "id": "arxiv-2611-14664",
+        "published_at": "2026-11-10",
+        "updated_at": "2026-11-10",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "Improving Entrepreneurial Skills by Practicing with AI",
+        "authors": [
+          "Amir Globerson",
+          "Anisha Choudhury",
+          "Anna Iurchenko",
+          "Ashley Hemmy",
+          "Avinatan Hassidim",
+          "Cathy Cheung",
+          "Christine Ryan",
+          "Darlene Lacey",
+          "Elizabeth Kim",
+          "Femi Olanubi",
+          "Gabby Espinosa",
+          "Gaby Andrews",
+          "Gal Elidan",
+          "Hannah Lieber",
+          "Hairong Mu",
+          "Jason Delgatto",
+          "J. D. LaRock",
+          "Jeannine Schloss",
+          "Katherine Chou",
+          "Nir Kerem",
+          "Niv Efron",
+          "Rajvi Kapadia",
+          "Rena Levitt",
+          "Rotem Yulzary",
+          "Shashank Agarwal",
+          "Tracey Lee-Joe",
+          "Victor Martinez",
+          "Yael Haramaty",
+          "Yishay Mor",
+          "Yossi Matias"
+        ],
+        "year": 2026,
+        "arxiv_id": "2611.02016v2",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2611.02016v2",
+        "id": "arxiv-2611-02016",
+        "published_at": "2026-11-01",
+        "updated_at": "2026-11-23",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "A Grey Literature Review of Graduate Students' Research Practices and Skills in the LLM Era",
+        "authors": [
+          "Enne Rebeca Silva de Freitas",
+          "Gustavo Pinto",
+          "Danilo Monteiro"
+        ],
+        "year": 2026,
+        "arxiv_id": "2607.29519v2",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2607.29519v2",
+        "id": "arxiv-2607-29519",
+        "published_at": "2026-07-31",
+        "updated_at": "2026-11-17",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "Proceedings of The First Reflection in Creative Experience (RiCE) Workshop",
+        "authors": [
+          "Corey Ford",
+          "Olga Sutskova",
+          "Samuel Rhys Cox",
+          "Sarah Sterman",
+          "Max Kreminski",
+          "Rosa Van Koningsbruggen",
+          "Anqi Wang",
+          "Ege Otenen",
+          "Karly Ross",
+          "Giulia Di Fede",
+          "Yinmiao Li",
+          "Salvatore Andolina",
+          "Marit Bentvelzen",
+          "Pan Hui",
+          "Nick Bryan-Kinns"
+        ],
+        "year": 2026,
+        "arxiv_id": "2607.24558v2",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2607.24558v2",
+        "id": "arxiv-2607-24558",
+        "published_at": "2026-07-27",
+        "updated_at": "2026-11-13",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "When the Scaffold Stays On: AI, Practice Style, and Screening in Elite Skill Formation",
+        "authors": [
+          "Song Yao"
+        ],
+        "year": 2026,
+        "arxiv_id": "2606.06253v5",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2606.06253v5",
+        "id": "arxiv-2606-06253",
+        "published_at": "2026-06-04",
+        "updated_at": "2026-11-20",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "How AI Impacts Skill Formation",
+        "authors": [
+          "Judy Hanwen Shen",
+          "Alex Tamkin"
+        ],
+        "year": 2026,
+        "arxiv_id": "2601.20245v3",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2601.20245v3",
+        "id": "arxiv-2601-20245",
+        "published_at": "2026-01-28",
+        "updated_at": "2026-11-23",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "Toward LLM-Supported Automated Assessment of Critical Thinking Subskills",
+        "authors": [
+          "Marisa C. Peczuh",
+          "Nischal Ashok Kumar",
+          "Ryan Baker",
+          "Blair Lehman",
+          "Danielle Eisenberg",
+          "Caitlin Mills",
+          "Payu Wittawatolarn",
+          "Kushaan Naskar",
+          "Keerthi Chebrolu",
+          "Sudhip Nashi",
+          "Cadence Young",
+          "Brayden Liu",
+          "Sherry Lachman",
+          "Andrew Lan"
+        ],
+        "year": 2025,
+        "arxiv_id": "2510.12915v3",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2510.12915v3",
+        "id": "arxiv-2510-12915",
+        "published_at": "2025-10-14",
+        "updated_at": "2026-11-16",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      },
+      {
+        "title": "VizCopilot: Fostering Appropriate Reliance on Enterprise Chatbots with Context Visualization",
+        "authors": [
+          "Sam Yu-Te Lee",
+          "Jingya Chen",
+          "Albert Calzaretto",
+          "Richard Lee",
+          "Samir Passi",
+          "Alice Ferng",
+          "Mihaela Vorvoreanu"
+        ],
+        "year": 2025,
+        "arxiv_id": "2510.11954v3",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2510.11954v3",
+        "id": "arxiv-2510-11954",
+        "published_at": "2025-10-13",
+        "updated_at": "2026-11-12",
+        "checked_at": "2026-11-30",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-11-30"
+      }
+    ]
   },
-  "searches": [],
+  "searches": [
+    {
+      "topic": "human-agency",
+      "strategy": "recent",
+      "label": "Incremental submittedDate",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202611302359%5D+AND+submittedDate%3A%5B202611090000+TO+202611302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "returned": 6,
+      "eligible_returned": 6,
+      "total_matches": 6,
+      "truncated": false,
+      "scope_excluded": 0,
+      "scope_excluded_ids": [],
+      "response_sha256": "e37c7fe962039ea853908e3a8f950bbe6515b248ba066119fde456779561497c",
+      "incremental": true,
+      "complete": true,
+      "window_start": "2026-11-09",
+      "page": 0
+    },
+    {
+      "topic": "human-agency",
+      "strategy": "recent",
+      "label": "Incremental lastUpdatedDate",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202611302359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
+      "returned": 100,
+      "eligible_returned": 13,
+      "total_matches": 477,
+      "truncated": false,
+      "scope_excluded": 2,
+      "scope_excluded_ids": [
+        "2608.25091v2",
+        "2608.30429v2"
+      ],
+      "response_sha256": "35d4a433806f85d0715a9427865f5d80aedc75e52da03f16d4c2078ffb59a9dc",
+      "incremental": true,
+      "complete": true,
+      "window_start": "2026-11-09",
+      "page": 0
+    }
+  ],
   "coverage": {
     "human-agency": {
-      "papers": 0,
+      "papers": 13,
       "first_year": null,
       "last_year": null,
-      "years": {},
-      "groups": {},
-      "note": "Automatic candidate scan not yet run for this new focus; reviewed sources are in its review."
+      "years": {
+        "2025": 2,
+        "2026": 11
+      },
+      "groups": {
+        "relevance": 0,
+        "recent": 13,
+        "earlier": 0,
+        "evaluation": 0
+      },
+      "note": "Automatic candidate scan not yet run for this new focus; reviewed sources are in its review.",
+      "first_publication": "2025-10-13",
+      "last_publication": "2026-11-24",
+      "systematic_search_complete": false,
+      "full_text_reviewed": 0
     }
   },
-  "plan_sha256": "97b575903f8069550ba0542f8ba1d30a6d89c44a5d47c10226e9dce467b332d2",
+  "plan_sha256": "c7e67d22df462275aa1605f5585a523fb45e5b2b4f620f5849fb7944405ad6d8",
   "last_update": {
-    "checked_at": "2026-11-16",
-    "window_start": "2026-11-06",
-    "topics": {}
+    "checked_at": "2026-11-30",
+    "window_start": "2026-11-09",
+    "topics": {
+      "human-agency": {
+        "added": 13,
+        "updated": 0,
+        "added_ids": [
+          "2510.11954",
+          "2510.12915",
+          "2601.20245",
+          "2606.06253",
+          "2607.24558",
+          "2607.29519",
+          "2611.02016",
+          "2611.14664",
+          "2611.14833",
+          "2611.23058",
+          "2611.25734",
+          "2611.27011",
+          "2611.33471"
+        ],
+        "updated_ids": []
+      }
+    }
   }
 }
