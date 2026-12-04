@@ -1,24 +1,24 @@
 {
   "kind": "review-forge-public-site",
   "files": {
-    "app.js": "858bf2956dc234af9184053b2c8fbf8b62fb4d5b78ce08c83603de171028ba5c",
-    "data/discovery.json": "8cf94ad5d97494474f0b86f1193545024a235aa678304c3f04ed2e368c89c61a",
-    "data/library.json": "d68f8c3fdc21a4cffd5b44ffae9f057f3635c02c936b67ffd51e4bb5a5d3055f",
+    "app.js": "b8cd91dcf9b21f7d0416e5481f617b13db0e17034ef69da70e7e94528e4897d3",
+    "data/discovery.json": "92d73fa793652c7c83b27aa360b5632c484d44ca0ad036e985f48149be9cc9b7",
+    "data/library.json": "3b5793c43c1b0ccb99c8d31e40dfbe966b6145e08b1b3a5d737b54da8bf2ac19",
     "data/reviews/human-agency/editorial-2026-11-22.2.json": "760a4f0fce353b4ee230df8f448749359f641b4d181aa5ed0d8e1ce995970690",
     "data/reviews/human-agency/editorial-2026-11-22.3.json": "5024c9862a799d6f0f14de739996f3548d324491125b10d4b9fa74254faf0ea5",
     "data/reviews/human-agency/editorial-2026-11-22.json": "1314e4c4171872e77baf840dc509985736beac8b20556bfa9b1f5a41d754cab8",
-    "data/search-method.json": "11f859ee9c2778c60b7f787e2244c71354f44dacca2ed81ea6b619c4875d7c05",
-    "data/topics/human-agency.json": "f3ae7d978aaf0633c691fd41038cc5dde7a92a8e9bdf43682237334f827bf5a6",
+    "data/search-method.json": "f7ff615c701de965f2b770f583e8f4c057a8ac997cb095c6a54aea2bfadc74b4",
+    "data/topics/human-agency.json": "1d5a2f552f0638848885052f7032119f7d4ee99316e1002a498982c7235df031",
     "exports/human-agency/editorial-2026-11-22/index.html": "1270a6cf6bccc72840e9cbf5d4f6d930f2cba1d21c884b473be34b3eb2641330",
     "exports/human-agency/editorial-2026-11-22/references.bib": "3d53a1a699b3624d22ef15d878f7af39aec2eb31e38cc3d2fcdf06d62bbd2bff",
     "exports/human-agency/editorial-2026-11-22.2/index.html": "419111206c340db6f39c3e22b37dd53d7c9ba632423c858c93455c3550c69172",
     "exports/human-agency/editorial-2026-11-22.2/references.bib": "fb903c0a7d3ff6b78e048636b4a4894f1d9a94a266196ccf9a17bf64c4bd1d19",
     "exports/human-agency/editorial-2026-11-22.3/index.html": "bde3e6906b5687ae730f1d90a5016cdb71964b781d2e33d2a6301969e4f7a9e6",
     "exports/human-agency/editorial-2026-11-22.3/references.bib": "08d634ce6dceec480ae25d1b04b911f2ffee025356c7e102e7294866fab1007e",
-    "exports/reading-lists/human-agency/references.bib": "8b71bba6924bccac2abf173a7f4c0fdfcb8b83c89c21d7fe4141953cd4b30081",
-    "index.html": "777cd2ec7198784edfaa90b8ddfd2ce025f065a47e85c24871cb891e60e359c3",
+    "exports/reading-lists/human-agency/references.bib": "d3b8b4f2834daeb3dabee9d828cd9ebd1d71686243a5611642386bdd4f92be96",
+    "index.html": "429d2316577555c7c951024c7e6544bab540986b2d7bbe0b02a49e00d3fc289b",
     "mark.svg": "0b0223a5be0c67a3c8fe3c9a78cc817a8a4fda609ca495427aede09f1f185bfb",
-    "related.html": "3f26fd3895d8da6bcde0810ca708348b078ea6b10aa013567e7c02eab25eb535",
-    "style.css": "b286f3584f978b218543fdc50b774bf4f0ea52be39847421dd7dda7fe452dd35"
+    "related.html": "9cda76a307ea25e438e37aa1352c6e9d9a53463b0249ea62fede7945391b2eac",
+    "style.css": "3ff2d9590e7a36c8156c93889b0c7c44efb58f0a751d674bbd3ddec97fa8f529"
   }
 }

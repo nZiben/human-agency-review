@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30",
-  "through": "2026-11-30",
+  "checked_at": "2026-12-04",
+  "through": "2026-12-04",
   "method": "Retained initial bounded corpus plus incremental, paginated arXiv submission/update discovery with a seven-day overlap. Explicit title/abstract filters; metadata-only candidates. No automatic scientific synthesis or review changes.",
   "topics": {
     "human-agency": [
@@ -18,7 +18,7 @@
         "id": "arxiv-2611-33471",
         "published_at": "2026-11-24",
         "updated_at": "2026-11-24",
-        "checked_at": "2026-11-30",
+        "checked_at": "2026-12-04",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -26,6 +26,33 @@
           "recent"
         ],
         "added_at": "2026-11-30"
+      },
+      {
+        "title": "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation",
+        "authors": [
+          "Mingxi Yan",
+          "Vasudha Varadarajan",
+          "Qiaosi Wang",
+          "Qing Xiao",
+          "Hong Shen",
+          "Jodi Forlizzi",
+          "Maarten Sap"
+        ],
+        "year": 2026,
+        "arxiv_id": "2611.33327v2",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2611.33327v2",
+        "id": "arxiv-2611-33327",
+        "published_at": "2026-11-24",
+        "updated_at": "2026-11-30",
+        "checked_at": "2026-12-04",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-04"
       },
       {
         "title": "FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models",
@@ -191,7 +218,7 @@
         "id": "arxiv-2611-02016",
         "published_at": "2026-11-01",
         "updated_at": "2026-11-23",
-        "checked_at": "2026-11-30",
+        "checked_at": "2026-12-04",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -259,6 +286,34 @@
         "added_at": "2026-11-30"
       },
       {
+        "title": "Data Annotations as Pedagogical Hints: From Subjective Labels to Critical Thinking",
+        "authors": [
+          "Ralf Raumanns",
+          "Theresa Elstner",
+          "Louis Ferger-Andrews",
+          "Louise M. Carlsen",
+          "Martin Potthast",
+          "Gerard Schouten",
+          "Josien P. W. Pluim",
+          "Veronika Cheplygina"
+        ],
+        "year": 2026,
+        "arxiv_id": "2607.20149v3",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2607.20149v3",
+        "id": "arxiv-2607-20149",
+        "published_at": "2026-07-22",
+        "updated_at": "2026-11-30",
+        "checked_at": "2026-12-04",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-04"
+      },
+      {
         "title": "When the Scaffold Stays On: AI, Practice Style, and Screening in Elite Skill Formation",
         "authors": [
           "Song Yao"
@@ -292,7 +347,7 @@
         "id": "arxiv-2601-20245",
         "published_at": "2026-01-28",
         "updated_at": "2026-11-23",
-        "checked_at": "2026-11-30",
+        "checked_at": "2026-12-04",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -369,52 +424,49 @@
       "topic": "human-agency",
       "strategy": "recent",
       "label": "Incremental submittedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202611302359%5D+AND+submittedDate%3A%5B202611090000+TO+202611302359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
-      "returned": 6,
-      "eligible_returned": 6,
-      "total_matches": 6,
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612042359%5D+AND+submittedDate%3A%5B202611230000+TO+202612042359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "returned": 2,
+      "eligible_returned": 2,
+      "total_matches": 2,
       "truncated": false,
       "scope_excluded": 0,
       "scope_excluded_ids": [],
-      "response_sha256": "e37c7fe962039ea853908e3a8f950bbe6515b248ba066119fde456779561497c",
+      "response_sha256": "62b1e1176b28d936b49b14a08ef4104686794f1ad921abc7135bd670c0008fad",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-09",
+      "window_start": "2026-11-23",
       "page": 0
     },
     {
       "topic": "human-agency",
       "strategy": "recent",
       "label": "Incremental lastUpdatedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202611302359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612042359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
       "returned": 100,
-      "eligible_returned": 13,
-      "total_matches": 477,
+      "eligible_returned": 5,
+      "total_matches": 478,
       "truncated": false,
-      "scope_excluded": 2,
-      "scope_excluded_ids": [
-        "2608.25091v2",
-        "2608.30429v2"
-      ],
-      "response_sha256": "35d4a433806f85d0715a9427865f5d80aedc75e52da03f16d4c2078ffb59a9dc",
+      "scope_excluded": 0,
+      "scope_excluded_ids": [],
+      "response_sha256": "385f286fa1cd5027e13c08e1a4591b84b06eedd7f180aca070d264c309b577e1",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-09",
+      "window_start": "2026-11-23",
       "page": 0
     }
   ],
   "coverage": {
     "human-agency": {
-      "papers": 13,
+      "papers": 15,
       "first_year": null,
       "last_year": null,
       "years": {
         "2025": 2,
-        "2026": 11
+        "2026": 13
       },
       "groups": {
         "relevance": 0,
-        "recent": 13,
+        "recent": 15,
         "earlier": 0,
         "evaluation": 0
       },
@@ -425,28 +477,17 @@
       "full_text_reviewed": 0
     }
   },
-  "plan_sha256": "c7e67d22df462275aa1605f5585a523fb45e5b2b4f620f5849fb7944405ad6d8",
+  "plan_sha256": "74f7b956520594e1c4380f86600a4db0ad24a18d28a2a0268e5a8958ea7777a0",
   "last_update": {
-    "checked_at": "2026-11-30",
-    "window_start": "2026-11-09",
+    "checked_at": "2026-12-04",
+    "window_start": "2026-11-23",
     "topics": {
       "human-agency": {
-        "added": 13,
+        "added": 2,
         "updated": 0,
         "added_ids": [
-          "2510.11954",
-          "2510.12915",
-          "2601.20245",
-          "2606.06253",
-          "2607.24558",
-          "2607.29519",
-          "2611.02016",
-          "2611.14664",
-          "2611.14833",
-          "2611.23058",
-          "2611.25734",
-          "2611.27011",
-          "2611.33471"
+          "2607.20149",
+          "2611.33327"
         ],
         "updated_ids": []
       }
