@@ -1,13 +1,12 @@
 {
-  "checked_at": "2026-12-04",
-  "window_start": "2026-11-23",
+  "checked_at": "2026-12-07",
+  "window_start": "2026-11-27",
   "topics": {
     "human-agency": {
-      "added": 2,
+      "added": 1,
       "updated": 0,
       "added_ids": [
-        "2607.20149",
-        "2611.33327"
+        "2606.30906"
       ],
       "updated_ids": []
     }

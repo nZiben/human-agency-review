@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04",
-  "through": "2026-12-04",
+  "checked_at": "2026-12-07",
+  "through": "2026-12-07",
   "method": "Retained initial bounded corpus plus incremental, paginated arXiv submission/update discovery with a seven-day overlap. Explicit title/abstract filters; metadata-only candidates. No automatic scientific synthesis or review changes.",
   "topics": {
     "human-agency": [
@@ -45,7 +45,7 @@
         "id": "arxiv-2611-33327",
         "published_at": "2026-11-24",
         "updated_at": "2026-11-30",
-        "checked_at": "2026-12-04",
+        "checked_at": "2026-12-07",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -304,7 +304,7 @@
         "id": "arxiv-2607-20149",
         "published_at": "2026-07-22",
         "updated_at": "2026-11-30",
-        "checked_at": "2026-12-04",
+        "checked_at": "2026-12-07",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -312,6 +312,29 @@
           "recent"
         ],
         "added_at": "2026-12-04"
+      },
+      {
+        "title": "Investigating Multi-Agent Deliberation in Law",
+        "authors": [
+          "Cor Steging",
+          "Ludi van Leeuwen",
+          "Tadeusz Zbiegień"
+        ],
+        "year": 2026,
+        "arxiv_id": "2606.30906v2",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2606.30906v2",
+        "id": "arxiv-2606-30906",
+        "published_at": "2026-06-29",
+        "updated_at": "2026-12-04",
+        "checked_at": "2026-12-07",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-07"
       },
       {
         "title": "When the Scaffold Stays On: AI, Practice Style, and Screening in Elite Skill Formation",
@@ -424,49 +447,49 @@
       "topic": "human-agency",
       "strategy": "recent",
       "label": "Incremental submittedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612042359%5D+AND+submittedDate%3A%5B202611230000+TO+202612042359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
-      "returned": 2,
-      "eligible_returned": 2,
-      "total_matches": 2,
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612072359%5D+AND+submittedDate%3A%5B202611270000+TO+202612072359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "returned": 0,
+      "eligible_returned": 0,
+      "total_matches": 0,
       "truncated": false,
       "scope_excluded": 0,
       "scope_excluded_ids": [],
-      "response_sha256": "62b1e1176b28d936b49b14a08ef4104686794f1ad921abc7135bd670c0008fad",
+      "response_sha256": "02395bea8ce9ea5613e38f2cd397be93766aa5087d005961f77c1ded384006c6",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-23",
+      "window_start": "2026-11-27",
       "page": 0
     },
     {
       "topic": "human-agency",
       "strategy": "recent",
       "label": "Incremental lastUpdatedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612042359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612072359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
       "returned": 100,
-      "eligible_returned": 5,
+      "eligible_returned": 3,
       "total_matches": 478,
       "truncated": false,
       "scope_excluded": 0,
       "scope_excluded_ids": [],
-      "response_sha256": "385f286fa1cd5027e13c08e1a4591b84b06eedd7f180aca070d264c309b577e1",
+      "response_sha256": "85c20c3b0ad2b4184ac67e9dba398e7f593738da1f56e5d213a2fde05bd1b4bc",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-23",
+      "window_start": "2026-11-27",
       "page": 0
     }
   ],
   "coverage": {
     "human-agency": {
-      "papers": 15,
+      "papers": 16,
       "first_year": null,
       "last_year": null,
       "years": {
         "2025": 2,
-        "2026": 13
+        "2026": 14
       },
       "groups": {
         "relevance": 0,
-        "recent": 15,
+        "recent": 16,
         "earlier": 0,
         "evaluation": 0
       },
@@ -477,17 +500,16 @@
       "full_text_reviewed": 0
     }
   },
-  "plan_sha256": "74f7b956520594e1c4380f86600a4db0ad24a18d28a2a0268e5a8958ea7777a0",
+  "plan_sha256": "ac08c7cb713b3898116fcffb5f13a7c6e973f59a37d91554b3ba0350e7e338de",
   "last_update": {
-    "checked_at": "2026-12-04",
-    "window_start": "2026-11-23",
+    "checked_at": "2026-12-07",
+    "window_start": "2026-11-27",
     "topics": {
       "human-agency": {
-        "added": 2,
+        "added": 1,
         "updated": 0,
         "added_ids": [
-          "2607.20149",
-          "2611.33327"
+          "2606.30906"
         ],
         "updated_ids": []
       }
