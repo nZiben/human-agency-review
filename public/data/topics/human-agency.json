@@ -1953,6 +1953,110 @@
       "reason": "Источник опубликованного обзора."
     },
     {
+      "id": "arxiv-2612-15019",
+      "title": "Assessment of VIGIL Care, a Rule-Based Computerized System to Support the Nursing Process: A Randomized Controlled Trial",
+      "authors": [
+        "Cynthia Abi Khalila",
+        "Antoine Saab",
+        "Jihane Rahme",
+        "Mouin Jammal",
+        "Christelle Kachouh",
+        "Elizabeth Aoun",
+        "Akram Redjdal",
+        "Jean-Baptiste Lamy",
+        "Brigitte Séroussi"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.15019v1",
+      "url": "https://arxiv.org/abs/2612.15019v1",
+      "published_at": "2026-12-09",
+      "updated_at": "2026-12-09",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2612-09889",
+      "title": "Cognitive Enablers: Toward Interfaces that Empower Users to Notice and Contest Hidden AI Defaults of Their Own Volition",
+      "authors": [
+        "Steven Molotnikov",
+        "Cathy Mengying Fang",
+        "Pattie Maes"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.09889v1",
+      "url": "https://arxiv.org/abs/2612.09889v1",
+      "published_at": "2026-12-06",
+      "updated_at": "2026-12-06",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2612-08935",
+      "title": "Tool Competence and Judgement -- Critical Thinking as an Educational Goal in the Age of AI",
+      "authors": [
+        "Julian Kunkel"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.08935v1",
+      "url": "https://arxiv.org/abs/2612.08935v1",
+      "published_at": "2026-12-05",
+      "updated_at": "2026-12-05",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2612-08816",
+      "title": "Motion Streaming Needs Less History: A Future-Driven Model for Real-Time Responsive Human Motion and Interaction Generation",
+      "authors": [
+        "Yingzhao Jian",
+        "Yize Gu",
+        "Hehe Fan"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.08816v1",
+      "url": "https://arxiv.org/abs/2612.08816v1",
+      "published_at": "2026-12-05",
+      "updated_at": "2026-12-05",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
       "id": "arxiv-2611-33471",
       "title": "Designing an Integrated Learning Ecosystem for Introductory Python Programming: Scaffolded Problem Solving, Tablet-Inspired Navigation, and AI-Enhanced Instruction",
       "authors": [
@@ -1994,7 +2098,7 @@
       "url": "https://arxiv.org/abs/2611.33327v2",
       "published_at": "2026-11-24",
       "updated_at": "2026-11-30",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2244,7 +2348,7 @@
       "url": "https://arxiv.org/abs/2607.20149v3",
       "published_at": "2026-07-22",
       "updated_at": "2026-11-30",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2269,7 +2373,7 @@
       "url": "https://arxiv.org/abs/2606.30906v2",
       "published_at": "2026-06-29",
       "updated_at": "2026-12-04",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2300,6 +2404,61 @@
       ],
       "screening_status": "not_fulltext_reviewed",
       "added_at": "2026-11-30",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2603-27777",
+      "title": "Exploring Student Perception on Gen AI Adoption in Higher Education: A Descriptive Study",
+      "authors": [
+        "Harpreet Singh",
+        "Jaspreet Singh",
+        "Satwant Singh",
+        "Rupinder Singh",
+        "Shamim Ibne Shahid",
+        "Mohammad Hassan",
+        "Tayarani Najaran"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2603.27777v4",
+      "url": "https://arxiv.org/abs/2603.27777v4",
+      "published_at": "2026-03-29",
+      "updated_at": "2026-12-09",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2512-23327",
+      "title": "Generative AI adoption in software engineering practice: An international survey",
+      "authors": [
+        "Görkem Giray",
+        "Onur Demirörs",
+        "Marcos Kalinowski",
+        "Daniel Mendez"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.jss.2026.113194",
+      "arxiv_id": "2512.23327v4",
+      "url": "https://arxiv.org/abs/2512.23327v4",
+      "published_at": "2025-12-29",
+      "updated_at": "2026-12-09",
+      "checked_at": "2026-12-14",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-14",
       "decision": "reading_list",
       "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
     },

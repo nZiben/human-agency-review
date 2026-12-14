@@ -1,10 +1,106 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07",
-  "through": "2026-12-07",
+  "checked_at": "2026-12-14",
+  "through": "2026-12-14",
   "method": "Retained initial bounded corpus plus incremental, paginated arXiv submission/update discovery with a seven-day overlap. Explicit title/abstract filters; metadata-only candidates. No automatic scientific synthesis or review changes.",
   "topics": {
     "human-agency": [
+      {
+        "title": "Assessment of VIGIL Care, a Rule-Based Computerized System to Support the Nursing Process: A Randomized Controlled Trial",
+        "authors": [
+          "Cynthia Abi Khalila",
+          "Antoine Saab",
+          "Jihane Rahme",
+          "Mouin Jammal",
+          "Christelle Kachouh",
+          "Elizabeth Aoun",
+          "Akram Redjdal",
+          "Jean-Baptiste Lamy",
+          "Brigitte Séroussi"
+        ],
+        "year": 2026,
+        "arxiv_id": "2612.15019v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2612.15019v1",
+        "id": "arxiv-2612-15019",
+        "published_at": "2026-12-09",
+        "updated_at": "2026-12-09",
+        "checked_at": "2026-12-14",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-14"
+      },
+      {
+        "title": "Cognitive Enablers: Toward Interfaces that Empower Users to Notice and Contest Hidden AI Defaults of Their Own Volition",
+        "authors": [
+          "Steven Molotnikov",
+          "Cathy Mengying Fang",
+          "Pattie Maes"
+        ],
+        "year": 2026,
+        "arxiv_id": "2612.09889v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2612.09889v1",
+        "id": "arxiv-2612-09889",
+        "published_at": "2026-12-06",
+        "updated_at": "2026-12-06",
+        "checked_at": "2026-12-14",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-14"
+      },
+      {
+        "title": "Tool Competence and Judgement -- Critical Thinking as an Educational Goal in the Age of AI",
+        "authors": [
+          "Julian Kunkel"
+        ],
+        "year": 2026,
+        "arxiv_id": "2612.08935v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2612.08935v1",
+        "id": "arxiv-2612-08935",
+        "published_at": "2026-12-05",
+        "updated_at": "2026-12-05",
+        "checked_at": "2026-12-14",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-14"
+      },
+      {
+        "title": "Motion Streaming Needs Less History: A Future-Driven Model for Real-Time Responsive Human Motion and Interaction Generation",
+        "authors": [
+          "Yingzhao Jian",
+          "Yize Gu",
+          "Hehe Fan"
+        ],
+        "year": 2026,
+        "arxiv_id": "2612.08816v1",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2612.08816v1",
+        "id": "arxiv-2612-08816",
+        "published_at": "2026-12-05",
+        "updated_at": "2026-12-05",
+        "checked_at": "2026-12-14",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-14"
+      },
       {
         "title": "Designing an Integrated Learning Ecosystem for Introductory Python Programming: Scaffolded Problem Solving, Tablet-Inspired Navigation, and AI-Enhanced Instruction",
         "authors": [
@@ -45,7 +141,7 @@
         "id": "arxiv-2611-33327",
         "published_at": "2026-11-24",
         "updated_at": "2026-11-30",
-        "checked_at": "2026-12-07",
+        "checked_at": "2026-12-14",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -304,7 +400,7 @@
         "id": "arxiv-2607-20149",
         "published_at": "2026-07-22",
         "updated_at": "2026-11-30",
-        "checked_at": "2026-12-07",
+        "checked_at": "2026-12-14",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -327,7 +423,7 @@
         "id": "arxiv-2606-30906",
         "published_at": "2026-06-29",
         "updated_at": "2026-12-04",
-        "checked_at": "2026-12-07",
+        "checked_at": "2026-12-14",
         "coverage": "metadata_only",
         "verification": "arxiv_metadata",
         "screening_status": "not_fulltext_reviewed",
@@ -358,6 +454,33 @@
         "added_at": "2026-11-30"
       },
       {
+        "title": "Exploring Student Perception on Gen AI Adoption in Higher Education: A Descriptive Study",
+        "authors": [
+          "Harpreet Singh",
+          "Jaspreet Singh",
+          "Satwant Singh",
+          "Rupinder Singh",
+          "Shamim Ibne Shahid",
+          "Mohammad Hassan",
+          "Tayarani Najaran"
+        ],
+        "year": 2026,
+        "arxiv_id": "2603.27777v4",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2603.27777v4",
+        "id": "arxiv-2603-27777",
+        "published_at": "2026-03-29",
+        "updated_at": "2026-12-09",
+        "checked_at": "2026-12-14",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-14"
+      },
+      {
         "title": "How AI Impacts Skill Formation",
         "authors": [
           "Judy Hanwen Shen",
@@ -378,6 +501,30 @@
           "recent"
         ],
         "added_at": "2026-11-30"
+      },
+      {
+        "title": "Generative AI adoption in software engineering practice: An international survey",
+        "authors": [
+          "Görkem Giray",
+          "Onur Demirörs",
+          "Marcos Kalinowski",
+          "Daniel Mendez"
+        ],
+        "year": 2025,
+        "arxiv_id": "2512.23327v4",
+        "doi": "10.1016/j.jss.2026.113194",
+        "url": "https://arxiv.org/abs/2512.23327v4",
+        "id": "arxiv-2512-23327",
+        "published_at": "2025-12-29",
+        "updated_at": "2026-12-09",
+        "checked_at": "2026-12-14",
+        "coverage": "metadata_only",
+        "verification": "arxiv_metadata",
+        "screening_status": "not_fulltext_reviewed",
+        "discovery_groups": [
+          "recent"
+        ],
+        "added_at": "2026-12-14"
       },
       {
         "title": "Toward LLM-Supported Automated Assessment of Critical Thinking Subskills",
@@ -447,69 +594,78 @@
       "topic": "human-agency",
       "strategy": "recent",
       "label": "Incremental submittedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612072359%5D+AND+submittedDate%3A%5B202611270000+TO+202612072359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
-      "returned": 0,
-      "eligible_returned": 0,
-      "total_matches": 0,
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612142359%5D+AND+submittedDate%3A%5B202611300000+TO+202612142359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "returned": 5,
+      "eligible_returned": 4,
+      "total_matches": 5,
       "truncated": false,
-      "scope_excluded": 0,
-      "scope_excluded_ids": [],
-      "response_sha256": "02395bea8ce9ea5613e38f2cd397be93766aa5087d005961f77c1ded384006c6",
+      "scope_excluded": 1,
+      "scope_excluded_ids": [
+        "2612.11487v1"
+      ],
+      "response_sha256": "6973be87fac0e719ceda6c27d678baf29393c5ed12d04e8bd88de87b0fc78492",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-27",
+      "window_start": "2026-11-30",
       "page": 0
     },
     {
       "topic": "human-agency",
       "strategy": "recent",
       "label": "Incremental lastUpdatedDate",
-      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612072359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
+      "url": "https://export.arxiv.org/api/query?search_query=%28%28all%3A%22overreliance%22+OR+all%3A%22cognitive+forcing%22+OR+all%3A%22skill+formation%22+OR+all%3A%22critical+thinking%22%29+AND+%28all%3A%22AI%22+OR+all%3A%22artificial+intelligence%22%29%29+AND+submittedDate%3A%5B201701010000+TO+202612142359%5D&start=0&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending",
       "returned": 100,
-      "eligible_returned": 3,
-      "total_matches": 478,
+      "eligible_returned": 9,
+      "total_matches": 484,
       "truncated": false,
-      "scope_excluded": 0,
-      "scope_excluded_ids": [],
-      "response_sha256": "85c20c3b0ad2b4184ac67e9dba398e7f593738da1f56e5d213a2fde05bd1b4bc",
+      "scope_excluded": 1,
+      "scope_excluded_ids": [
+        "2612.11487v1"
+      ],
+      "response_sha256": "5a1e0e6b4b6effca46c8f0a83d2a9bbf9df3f071d383ef9e1529cdc2726d14fb",
       "incremental": true,
       "complete": true,
-      "window_start": "2026-11-27",
+      "window_start": "2026-11-30",
       "page": 0
     }
   ],
   "coverage": {
     "human-agency": {
-      "papers": 16,
+      "papers": 22,
       "first_year": null,
       "last_year": null,
       "years": {
-        "2025": 2,
-        "2026": 14
+        "2025": 3,
+        "2026": 19
       },
       "groups": {
         "relevance": 0,
-        "recent": 16,
+        "recent": 22,
         "earlier": 0,
         "evaluation": 0
       },
       "note": "Automatic candidate scan not yet run for this new focus; reviewed sources are in its review.",
       "first_publication": "2025-10-13",
-      "last_publication": "2026-11-24",
+      "last_publication": "2026-12-09",
       "systematic_search_complete": false,
       "full_text_reviewed": 0
     }
   },
-  "plan_sha256": "ac08c7cb713b3898116fcffb5f13a7c6e973f59a37d91554b3ba0350e7e338de",
+  "plan_sha256": "332a5cac394a1af48786bb292e752281d583d3db0ecea742691ce2ab97616f56",
   "last_update": {
-    "checked_at": "2026-12-07",
-    "window_start": "2026-11-27",
+    "checked_at": "2026-12-14",
+    "window_start": "2026-11-30",
     "topics": {
       "human-agency": {
-        "added": 1,
+        "added": 6,
         "updated": 0,
         "added_ids": [
-          "2606.30906"
+          "2512.23327",
+          "2603.27777",
+          "2612.08816",
+          "2612.08935",
+          "2612.09889",
+          "2612.15019"
         ],
         "updated_ids": []
       }
