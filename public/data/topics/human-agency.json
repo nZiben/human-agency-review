@@ -1953,6 +1953,80 @@
       "reason": "Источник опубликованного обзора."
     },
     {
+      "id": "arxiv-2612-27451",
+      "title": "Who Paid for It? Evaluating Reasoning Cost in AI-Mediated Visual Analytics",
+      "authors": [
+        "Aritra Dasgupta",
+        "Naga Datha Saikiran Battula"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.27451v1",
+      "url": "https://arxiv.org/abs/2612.27451v1",
+      "published_at": "2026-12-16",
+      "updated_at": "2026-12-16",
+      "checked_at": "2026-12-21",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-21",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2612-25273",
+      "title": "Soft Skills in the AI-Driven Software development and design",
+      "authors": [
+        "Peter Kokol",
+        "Bojan Žlahtič",
+        "Marko Kokol"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.25273v1",
+      "url": "https://arxiv.org/abs/2612.25273v1",
+      "published_at": "2026-12-15",
+      "updated_at": "2026-12-15",
+      "checked_at": "2026-12-21",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-21",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2612-20512",
+      "title": "AI Reliance and Critical Thinking: A Taxonomy of Definitions and Measures",
+      "authors": [
+        "Sahar Babaei",
+        "Saeed Nosratabadi",
+        "Parisa Omidmand"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.20512v1",
+      "url": "https://arxiv.org/abs/2612.20512v1",
+      "published_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "checked_at": "2026-12-21",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-21",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
       "id": "arxiv-2612-15019",
       "title": "Assessment of VIGIL Care, a Rule-Based Computerized System to Support the Nursing Process: A Randomized Controlled Trial",
       "authors": [
@@ -1972,7 +2046,7 @@
       "url": "https://arxiv.org/abs/2612.15019v1",
       "published_at": "2026-12-09",
       "updated_at": "2026-12-09",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-21",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2425,7 +2499,7 @@
       "url": "https://arxiv.org/abs/2603.27777v4",
       "published_at": "2026-03-29",
       "updated_at": "2026-12-09",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-21",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2433,6 +2507,32 @@
       ],
       "screening_status": "not_fulltext_reviewed",
       "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2602-12873",
+      "title": "Knowledge-Based Design Requirements for Generative Social Robots in Higher Education",
+      "authors": [
+        "Stephan Vonschallen",
+        "Dominique Oberle",
+        "Theresa Schmiedel",
+        "Friederike Eyssel"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2602.12873v6",
+      "url": "https://arxiv.org/abs/2602.12873v6",
+      "published_at": "2026-02-13",
+      "updated_at": "2026-12-13",
+      "checked_at": "2026-12-21",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-21",
       "decision": "reading_list",
       "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
     },
@@ -2451,7 +2551,7 @@
       "url": "https://arxiv.org/abs/2512.23327v4",
       "published_at": "2025-12-29",
       "updated_at": "2026-12-09",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-21",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
