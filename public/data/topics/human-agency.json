@@ -1953,6 +1953,34 @@
       "reason": "Источник опубликованного обзора."
     },
     {
+      "id": "arxiv-2612-39477",
+      "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+      "authors": [
+        "Chenyang Wang",
+        "Filippo Forte",
+        "Léane Wettstein",
+        "Steven P. Dow",
+        "Pierre Dillenbourg",
+        "Thiemo Wambsganss"
+      ],
+      "year": 2026,
+      "doi": "",
+      "arxiv_id": "2612.39477v1",
+      "url": "https://arxiv.org/abs/2612.39477v1",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "checked_at": "2026-12-28",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-28",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
       "id": "arxiv-2612-27451",
       "title": "Who Paid for It? Evaluating Reasoning Cost in AI-Mediated Visual Analytics",
       "authors": [
@@ -1965,7 +1993,7 @@
       "url": "https://arxiv.org/abs/2612.27451v1",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-28",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -1990,7 +2018,7 @@
       "url": "https://arxiv.org/abs/2612.25273v1",
       "published_at": "2026-12-15",
       "updated_at": "2026-12-15",
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-28",
       "coverage": "metadata_only",
       "verification": "arxiv_metadata",
       "discovery_groups": [
@@ -2559,6 +2587,32 @@
       ],
       "screening_status": "not_fulltext_reviewed",
       "added_at": "2026-12-14",
+      "decision": "reading_list",
+      "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
+    },
+    {
+      "id": "arxiv-2510-17753",
+      "title": "Human-AI Interactions and the Psychological Triad: A Multi-Domain Survey of Cognitive, Behavioral, and Emotional Impacts",
+      "authors": [
+        "Omar Al-Refai",
+        "Yadira Colunga Reyes",
+        "Celeste Riley",
+        "Eman Hammad"
+      ],
+      "year": 2025,
+      "doi": "",
+      "arxiv_id": "2510.17753v4",
+      "url": "https://arxiv.org/abs/2510.17753v4",
+      "published_at": "2025-10-20",
+      "updated_at": "2026-12-21",
+      "checked_at": "2026-12-28",
+      "coverage": "metadata_only",
+      "verification": "arxiv_metadata",
+      "discovery_groups": [
+        "recent"
+      ],
+      "screening_status": "not_fulltext_reviewed",
+      "added_at": "2026-12-28",
       "decision": "reading_list",
       "reason": "Проверена библиографическая запись arXiv. Полный текст и научные выводы ещё не разобраны; работа не является доказательством выводов обзора."
     },
